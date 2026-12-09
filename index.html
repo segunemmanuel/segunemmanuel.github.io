@@ -3,339 +3,319 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Emmanuel Adeyemi, software engineer in Birmingham</title>
+<meta name="theme-color" content="#ffffff">
+<title>Emmanuel Adeyemi — Software Engineer</title>
 <meta name="description" content="Emmanuel Adeyemi is a software engineer in Birmingham, UK. He builds ERP systems, safety platforms, geospatial tools and LLM products.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23FFD93B' stroke='%23111' stroke-width='5'/%3E%3Ctext x='32' y='43' font-family='Impact,sans-serif' font-size='30' text-anchor='middle' fill='%23EF3B3B' stroke='%23111' stroke-width='2'%3EEA%3C/text%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
-<script>if(!(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches))document.documentElement.classList.add("js");</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='white'/%3E%3Ctext x='32' y='45' font-family='Arial,sans-serif' font-size='34' font-weight='700' text-anchor='middle' fill='black'%3EEA%3C/text%3E%3C/svg%3E">
 <style>
-:root{
-  --ink:#111; --yellow:#FFD93B; --red:#EF3B3B; --blue:#4DA3FF; --pink:#FF7DB8; --teal:#22C3A6; --violet:#7B61FF;
-  --display:"Bangers","Comic Sans MS","Comic Neue",cursive;
-  --body:"Comic Neue","Comic Sans MS","Chalkboard SE",system-ui,sans-serif;
-  --bd:4px solid var(--ink);
-  --hard:6px 6px 0 var(--ink);
-  --star:polygon(100% 50%,84.77% 59.32%,93.3% 75%,75.46% 75.46%,75% 93.3%,59.32% 84.77%,50% 100%,40.68% 84.77%,25% 93.3%,24.54% 75.46%,6.7% 75%,15.23% 59.32%,0% 50%,15.23% 40.68%,6.7% 25%,24.54% 24.54%,25% 6.7%,40.68% 15.23%,50% 0%,59.32% 15.23%,75% 6.7%,75.46% 24.54%,93.3% 25%,84.77% 40.68%);
-  color-scheme:light;
+:root {
+  color-scheme: light;
+  --black: #000;
+  --grey: #767676;
+  --line: #dedede;
+  --page-width: 68rem;
 }
-*,*::before,*::after{box-sizing:border-box}
-html{scroll-snap-type:y proximity;scroll-behavior:smooth}
-@media (min-width:900px) and (min-height:640px){html{scroll-snap-type:y mandatory}}
-body{margin:0;font-family:var(--body);font-size:1.1rem;line-height:1.45;color:var(--ink);background:var(--ink)}
-a{color:inherit}
-:focus-visible{outline:3px solid var(--ink);outline-offset:3px;box-shadow:0 0 0 7px #fff}
-h1,h2,h3,p,dl,dd{margin:0}
-.wrap{position:relative;z-index:1;width:min(100% - 3rem,72rem);margin-inline:auto}
 
-/* One full-screen comic page per section */
-.page{position:relative;min-height:100vh;min-height:100svh;display:grid;align-items:center;overflow:hidden;
-  padding:clamp(3.5rem,9vh,6rem) 0 clamp(3.5rem,8vh,5rem);scroll-snap-align:start;
-  background-color:var(--bg);
-  background-image:radial-gradient(rgba(17,17,17,.2) 1.4px,transparent 1.9px);background-size:14px 14px;
-  border-bottom:var(--bd)}
-.hero{--bg:var(--yellow);
-  background-image:repeating-conic-gradient(from 0deg at 80% 38%,rgba(255,255,255,.45) 0 5deg,transparent 5deg 10deg),radial-gradient(rgba(17,17,17,.18) 1.4px,transparent 1.9px);
-  background-size:100% 100%,14px 14px}
-#experience{--bg:var(--blue)}
-#ventures{--bg:var(--pink)}
-#stack{--bg:var(--teal)}
-.end{--bg:var(--violet)}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 6rem; }
+body {
+  margin: 0;
+  background: #fff;
+  color: var(--black);
+  font-family: Inter, "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: .2em; }
+a:hover { opacity: .58; }
+a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+h1, h2, h3, p, ul, dl, dd { margin: 0; }
+.wrap { width: min(100% - 3rem, var(--page-width)); margin-inline: auto; }
 
-/* Comic type */
-.logo,h2,.big{font-family:var(--display);font-weight:400;letter-spacing:.03em;line-height:.98;color:#fff;
-  -webkit-text-stroke:3px var(--ink);paint-order:stroke fill;text-shadow:5px 5px 0 var(--ink)}
-.logo{font-size:clamp(2.4rem,7vw,5rem);transform:rotate(-2deg)}
-h2{font-size:clamp(2.2rem,5.2vw,3.8rem)}
-.cap{display:inline-block;background:#fff;border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink);padding:.25rem .8rem;font-weight:700;font-size:1.05rem}
-.cap.y{background:var(--yellow)}
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  background: #fff;
+}
+.nav {
+  min-height: 4.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  border-bottom: 1px solid var(--line);
+}
+.brand { font-weight: 600; text-decoration: none; white-space: nowrap; }
+.nav-links { display: flex; align-items: center; gap: clamp(1rem, 3vw, 2.25rem); }
+.nav-links a { color: var(--grey); font-size: .9rem; text-decoration: none; }
+.nav-links a:hover { color: var(--black); }
 
-/* Pop-in on page entry */
-.pop{transform:rotate(var(--r,0deg))}
-html.js .pop{opacity:0}
-html.js .in .pop{animation:pop .55s cubic-bezier(.3,1.6,.5,1) both;animation-delay:calc(var(--i,0) * 90ms)}
-@keyframes pop{0%{opacity:0;transform:scale(.4) rotate(calc(var(--r,0deg) - 10deg))}100%{opacity:1;transform:scale(1) rotate(var(--r,0deg))}}
+main { display: block; }
+.section { padding-block: clamp(4.5rem, 10vw, 8rem); }
+.hero { min-height: min(42rem, calc(100svh - 4.5rem)); display: flex; align-items: center; }
+.hero-content { max-width: 47rem; }
+.eyebrow, .meta, .section-index { color: var(--grey); font-size: .84rem; }
+.eyebrow { margin-bottom: 1rem; }
+h1 { font-size: clamp(2.6rem, 8vw, 5.5rem); font-weight: 500; letter-spacing: -.065em; line-height: 1.02; }
+.role { margin-top: 1.25rem; font-size: clamp(1rem, 2.5vw, 1.2rem); }
+.statement { margin-top: 2.4rem; font-size: clamp(1.45rem, 4vw, 2.15rem); font-weight: 400; letter-spacing: -.035em; line-height: 1.3; }
+.intro { max-width: 39rem; margin-top: .9rem; color: var(--grey); }
+.social-links { display: flex; flex-wrap: wrap; gap: 1.5rem; margin-top: 2rem; }
+.social-links a { font-size: .9rem; }
 
-/* Cover */
-.hero .wrap{display:grid;gap:1.4rem;justify-items:start}
-.bubble{position:relative;background:#fff;border:var(--bd);border-radius:2.4rem 2.8rem 2.4rem 2rem/2rem;box-shadow:var(--hard);
-  padding:1.1rem 2rem 1.3rem;width:min(100%,41rem);margin-bottom:1.6rem}
-.bubble::before{content:"";position:absolute;left:3rem;bottom:-2.3rem;width:2.5rem;height:2.5rem;background:var(--ink);clip-path:polygon(0 0,100% 0,22% 100%)}
-.bubble::after{content:"";position:absolute;left:3.3rem;bottom:-1.6rem;width:1.7rem;height:1.9rem;background:#fff;clip-path:polygon(0 0,100% 0,22% 100%)}
-h1{font-family:var(--display);font-weight:400;font-size:clamp(2rem,6vw,4.1rem);line-height:1.04;letter-spacing:.03em;text-transform:uppercase}
-h1 .typed{display:block;min-height:1.1em;color:var(--red);-webkit-text-stroke:2px var(--ink);paint-order:stroke fill}
-.caret{display:inline-block;width:.09em;height:.85em;margin-left:.08em;background:var(--ink);vertical-align:-.04em;animation:blink 1s steps(1) infinite}
-@keyframes blink{50%{opacity:0}}
-@media (max-width:520px){h1 .typed{min-height:2.2em}}
-.lede{max-width:30rem;font-weight:700;font-size:1.2rem}
-.actions{display:flex;flex-wrap:wrap;align-items:center;gap:.9rem 1.1rem}
-.btn{display:inline-block;font-family:var(--display);font-size:1.35rem;letter-spacing:.06em;line-height:1.1;color:var(--ink);
-  background:var(--c,#fff);border:var(--bd);box-shadow:5px 5px 0 var(--ink);padding:.55rem 1.3rem;text-decoration:none;cursor:pointer;
-  transition:transform .08s,box-shadow .08s}
-.btn:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--ink)}
-.btn:active{transform:translate(4px,4px);box-shadow:1px 1px 0 var(--ink)}
-.btn.red{--c:var(--red)}
-.hint{position:absolute;left:50%;bottom:.9rem;z-index:2;transform:translateX(-50%);font-family:var(--display);font-size:1.2rem;letter-spacing:.06em;text-decoration:none;
-  background:#fff;border:3px solid var(--ink);padding:.1rem .9rem;box-shadow:3px 3px 0 var(--ink);animation:bob 1.2s ease-in-out infinite}
-@keyframes bob{50%{transform:translate(-50%,5px)}}
+.section-heading {
+  display: grid;
+  grid-template-columns: minmax(7rem, 1fr) 3fr;
+  align-items: baseline;
+  gap: 1rem;
+  margin-bottom: 2.5rem;
+}
+h2 { font-size: clamp(1.8rem, 4vw, 2.5rem); font-weight: 500; letter-spacing: -.045em; line-height: 1.2; }
+.entries { border-top: 1px solid var(--line); }
+.entry {
+  display: grid;
+  grid-template-columns: minmax(7rem, 1fr) 3fr;
+  gap: 1rem;
+  padding: 1.6rem 0;
+  border-bottom: 1px solid var(--line);
+}
+.entry-main { display: grid; grid-template-columns: minmax(10rem, 1fr) 1.3fr; gap: 1rem 2rem; }
+h3 { font-size: 1rem; font-weight: 600; line-height: 1.5; }
+.company { color: var(--grey); }
+.description { grid-column: 1 / -1; max-width: 39rem; color: var(--grey); font-size: .95rem; }
 
-/* Sound-effect bursts */
-.sfx{position:absolute;z-index:2;filter:drop-shadow(4px 0 0 var(--ink)) drop-shadow(-4px 0 0 var(--ink)) drop-shadow(0 4px 0 var(--ink)) drop-shadow(0 -4px 0 var(--ink))}
-.sfx span{display:grid;place-content:center;text-align:center;width:var(--s,6rem);aspect-ratio:1;background:var(--c,var(--red));clip-path:var(--star);
-  font-family:var(--display);font-size:var(--f,1.2rem);line-height:1;letter-spacing:.03em;color:#fff;-webkit-text-stroke:1.5px var(--ink);paint-order:stroke fill;animation:throb 2s ease-in-out infinite}
-.sfx small{display:block;margin-top:.2rem;font-family:var(--body);font-weight:700;font-size:.8rem;line-height:1.1;color:var(--ink);-webkit-text-stroke:0}
-@keyframes throb{50%{transform:scale(1.07) rotate(4deg)}}
-.hero .sfx{--s:clamp(9rem,20vw,15rem);--f:clamp(2.2rem,5vw,3.8rem);--c:var(--red);right:clamp(.5rem,6vw,7rem);top:clamp(4.5rem,15vh,9rem)}
-.hero .sfx small{font-size:clamp(.8rem,1.5vw,1.1rem)}
-.panel .sfx{top:-2.3rem;right:-1.2rem}
+.two-column { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(3rem, 9vw, 7rem); }
+.subsection h3 { margin-bottom: 1.2rem; font-size: 1.1rem; }
+.venture { padding: 1.2rem 0; border-top: 1px solid var(--line); }
+.venture:last-child { border-bottom: 1px solid var(--line); }
+.venture p { max-width: 31rem; margin-top: .45rem; color: var(--grey); font-size: .95rem; }
+.skill-group { display: grid; grid-template-columns: minmax(6rem, .7fr) 2fr; gap: 1rem; padding: .8rem 0; border-top: 1px solid var(--line); }
+.skill-group:last-child { border-bottom: 1px solid var(--line); }
+.skill-group dt { color: var(--grey); font-size: .9rem; }
+.skill-group dd { font-size: .95rem; }
+.education-entry { padding: 1rem 0; border-top: 1px solid var(--line); }
+.education-entry:last-child { border-bottom: 1px solid var(--line); }
+.education-entry p { margin-top: .15rem; color: var(--grey); font-size: .92rem; }
 
-/* Panels */
-.panel{position:relative;background:#fff;border:var(--bd);box-shadow:var(--hard);padding:1.1rem 1.2rem 1.25rem}
-.panel h3{font-family:var(--display);font-weight:400;font-size:1.55rem;letter-spacing:.03em;line-height:1.05}
-.panel .co{display:block;font-weight:700;margin:.15rem 0 .45rem}
-.panel p{font-size:1rem}
-.yr{display:inline-block;background:var(--yellow);border:3px solid var(--ink);font-family:var(--display);font-size:1.15rem;letter-spacing:.06em;line-height:1.2;padding:0 .6rem;margin:-1.95rem 0 .6rem -1.7rem;transform:rotate(-2deg)}
-.head{display:grid;gap:.9rem;align-content:center;justify-items:start}
-.grid{display:grid;gap:2.6rem 2rem}
-@media (min-width:900px){.grid.three{grid-template-columns:repeat(3,1fr)}}
-@media (min-width:700px){.grid.two{grid-template-columns:repeat(2,1fr)}}
-.big-panel h3{font-size:2.4rem;margin-bottom:.5rem}
-.big-panel p{font-size:1.2rem}
-.tags{display:flex;flex-wrap:wrap;gap:.7rem;list-style:none;margin:.9rem 0 0;padding:0}
-.tags li{border:3px solid var(--ink);background:var(--c,var(--yellow));padding:.15rem .8rem;font-weight:700;box-shadow:3px 3px 0 var(--ink);transform:rotate(var(--r,0deg))}
-.tags li:nth-child(3n+2){--c:var(--pink)}
-.tags li:nth-child(3n){--c:var(--blue)}
-.tags li:nth-child(odd){--r:-2deg}
-.tags li:nth-child(even){--r:2deg}
-.edu{list-style:none;margin:.8rem 0 0;padding:0;display:grid;gap:.8rem}
-.edu b{display:block;font-size:1.1rem}
+.contact { border-top: 1px solid var(--line); }
+.contact h2 { max-width: 17ch; font-size: clamp(2.2rem, 6vw, 4rem); }
+.contact-email { display: inline-block; margin-top: 1.5rem; font-size: clamp(1.05rem, 3vw, 1.35rem); }
+.contact .social-links { margin-top: 1.25rem; }
+.copy-row { display: flex; align-items: center; gap: 1rem; margin-top: 1.1rem; }
+.copy-button {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--grey);
+  font: inherit;
+  font-size: .85rem;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+  cursor: pointer;
+}
+.copy-button:hover { color: var(--black); }
+.status { color: var(--grey); font-size: .85rem; }
+.footer { padding: 2rem 0; border-top: 1px solid var(--line); color: var(--grey); font-size: .82rem; }
 
-/* Final page */
-.end .wrap{display:grid;gap:1.4rem;justify-items:start}
-.end h2{max-width:16ch;font-size:clamp(2.4rem,6.4vw,5rem)}
-.mail{display:inline-block;background:#fff;color:var(--ink);border:var(--bd);box-shadow:var(--hard);padding:.5rem 1.1rem;font-weight:700;font-size:clamp(1.1rem,3.4vw,1.9rem);word-break:break-all}
-.status{min-height:1.5em;font-weight:700;color:#fff;text-shadow:2px 2px 0 var(--ink)}
-.foot{font-weight:700;color:#fff;text-shadow:2px 2px 0 var(--ink)}
-.end .sfx{--s:clamp(7rem,15vw,11rem);--f:clamp(1.6rem,3.4vw,2.6rem);--c:var(--yellow);right:clamp(.5rem,6vw,7rem);bottom:clamp(3rem,10vh,6rem)}
-.end .sfx span{color:var(--red)}
+@media (max-width: 640px) {
+  .wrap { width: min(100% - 2.5rem, var(--page-width)); }
+  .nav { min-height: 4rem; flex-wrap: wrap; gap: .4rem 1rem; padding-block: .8rem; }
+  .brand { font-size: .9rem; }
+  .nav-links { gap: .9rem; }
+  .nav-links a { font-size: .8rem; }
+  .hero { min-height: auto; padding-block: 7rem; }
+  .section-heading, .entry { grid-template-columns: 1fr; gap: .5rem; }
+  .section-heading { margin-bottom: 1.8rem; }
+  .entry { gap: .35rem; padding: 1.3rem 0; }
+  .entry-main { grid-template-columns: 1fr; gap: .15rem; }
+  .description { grid-column: auto; margin-top: .4rem; }
+  .two-column { grid-template-columns: 1fr; gap: 3rem; }
+}
 
-/* Page indicator */
-.dots{position:fixed;right:.9rem;top:50%;transform:translateY(-50%);z-index:10;display:flex;flex-direction:column;gap:.8rem}
-.dots a{position:relative;width:1.3rem;height:1.3rem;border-radius:50%;background:#fff;border:3px solid var(--ink);transition:transform .15s,background .15s}
-.dots a[aria-current="true"]{background:var(--red);transform:scale(1.35)}
-.dots a::after{content:attr(data-label);position:absolute;right:170%;top:50%;transform:translateY(-50%);white-space:nowrap;background:#fff;border:3px solid var(--ink);padding:0 .6rem;font-family:var(--display);letter-spacing:.05em;font-size:1.1rem;opacity:0;pointer-events:none;transition:opacity .15s}
-.dots a:hover::after,.dots a:focus-visible::after{opacity:1}
-@media (max-width:640px){.dots{right:.4rem;gap:.6rem}.dots a{width:1rem;height:1rem;border-width:2px}.dots a::after{display:none}.wrap{width:min(100% - 3.4rem,72rem);margin-right:2.2rem}}
-
-@media (prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  .caret,.hint,.sfx span{animation:none}
-  .btn{transition:none}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { scroll-behavior: auto !important; }
 }
 </style>
 </head>
 <body>
-
-<nav class="dots" aria-label="Pages">
-  <a href="#top" data-label="Cover" aria-label="Cover" aria-current="true"></a>
-  <a href="#experience" data-label="Experience" aria-label="Experience"></a>
-  <a href="#ventures" data-label="Ventures" aria-label="Ventures"></a>
-  <a href="#stack" data-label="Stack and study" aria-label="Stack and study"></a>
-  <a href="#contact" data-label="Contact" aria-label="Contact"></a>
-</nav>
+<header class="site-header">
+  <nav class="nav wrap" aria-label="Main navigation">
+    <a class="brand" href="#about">Emmanuel Adeyemi</a>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#ventures">Ventures</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+</header>
 
 <main>
-<section class="page hero in" id="top">
-  <div class="sfx pop" style="--i:4" aria-hidden="true"><span>POW!<small>Backends<br>since 2019</small></span></div>
-  <div class="wrap">
-    <p class="logo pop" style="--r:-2deg">Emmanuel Adeyemi</p>
-    <p class="cap pop" style="--r:-1deg;--i:1">Software engineer at Mercor, based in Birmingham.</p>
-    <div class="bubble pop" style="--i:2">
-      <h1 aria-label="I build ERP systems, safety platforms, geospatial tools and LLM products.">
-        <span aria-hidden="true">I build</span>
-        <span class="typed" aria-hidden="true"><span id="type">ERP systems</span><span class="caret"></span></span>
-      </h1>
+  <section class="section hero wrap" id="about">
+    <div class="hero-content">
+      <p class="eyebrow">Birmingham, UK</p>
+      <h1>Emmanuel Adeyemi</h1>
+      <p class="role">Software Engineer · Product Builder · MBA Student</p>
+      <p class="statement">“I build software systems, products and businesses.”</p>
+      <p class="intro">Studying for an MBA at the University of Law while building technology products. My work spans ERP systems, safety platforms, geospatial tools and LLM products.</p>
+      <div class="social-links" aria-label="Social links">
+        <a href="mailto:segun9679@gmail.com">Email</a>
+        <a href="https://github.com/segunemmanuel" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/segun-adeyemi" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
     </div>
-    <p class="lede pop" style="--i:3">Studying for an MBA at the University of Law, and building things on the side.</p>
-    <div class="actions pop" style="--i:3">
-      <a class="btn red" href="mailto:segun9679@gmail.com">Email me</a>
-      <a class="btn" href="https://github.com/segunemmanuel" rel="noopener">GitHub</a>
-      <a class="btn" href="https://www.linkedin.com/in/segun-adeyemi" rel="noopener">LinkedIn</a>
+  </section>
+
+  <section class="section wrap" id="experience">
+    <div class="section-heading">
+      <p class="section-index">01 / Experience</p>
+      <h2>Experience</h2>
     </div>
-  </div>
-  <a class="hint" href="#experience">Next page ↓</a>
-</section>
-
-<section class="page" id="experience">
-  <div class="wrap grid three">
-    <div class="head">
-      <p class="cap y pop" style="--r:-2deg">The story so far…</p>
-      <h2 class="pop" style="--i:1">Experience</h2>
-      <p class="cap pop" style="--i:2">Newest chapter first.</p>
+    <div class="entries">
+      <article class="entry">
+        <p class="meta">Now</p>
+        <div class="entry-main">
+          <h3>Software engineer</h3>
+          <p class="company">Mercor</p>
+          <p class="description">Software engineering at Mercor.</p>
+        </div>
+      </article>
+      <article class="entry">
+        <p class="meta">2023–2025</p>
+        <div class="entry-main">
+          <h3>Backend developer</h3>
+          <p class="company">POSSafetyNet</p>
+          <p class="description">Backend work on a safety platform used by US K–12 schools.</p>
+        </div>
+      </article>
+      <article class="entry">
+        <p class="meta">2023</p>
+        <div class="entry-main">
+          <h3>Backend developer</h3>
+          <p class="company">Streams</p>
+          <p class="description">Services for a geospatial product.</p>
+        </div>
+      </article>
+      <article class="entry">
+        <p class="meta">2022–2023</p>
+        <div class="entry-main">
+          <h3>Backend developer</h3>
+          <p class="company">Swift Medispark</p>
+          <p class="description">Backend work on a healthtech product.</p>
+        </div>
+      </article>
+      <article class="entry">
+        <p class="meta">2019–2021</p>
+        <div class="entry-main">
+          <h3>Developer, then product lead</h3>
+          <p class="company">Cuesoft</p>
+          <p class="description">Co-founded the company. Started Cueprise, an ERP product, and led a team of ten designers and developers from requirements to delivery.</p>
+        </div>
+      </article>
     </div>
+  </section>
 
-    <article class="panel pop" style="--r:1.5deg;--i:2">
-      <div class="sfx" aria-hidden="true" style="--s:5.4rem;--f:1.3rem;--c:var(--teal)"><span>NEW!</span></div>
-      <p class="yr">Now</p>
-      <h3>Software engineer</h3>
-      <span class="co">Mercor</span>
-      <p>Where I am right now.</p>
-    </article>
-
-    <article class="panel pop" style="--r:-1.5deg;--i:3">
-      <div class="sfx" aria-hidden="true" style="--s:5.8rem;--f:1.2rem"><span>BAM!</span></div>
-      <p class="yr">2023–2025</p>
-      <h3>Backend developer</h3>
-      <span class="co">POSSafetyNet</span>
-      <p>Backend work on a safety platform used by US K–12 schools.</p>
-    </article>
-
-    <article class="panel pop" style="--r:-1deg;--i:4">
-      <div class="sfx" aria-hidden="true" style="--s:5.8rem;--f:1.1rem;--c:var(--violet)"><span>ZOOM!</span></div>
-      <p class="yr">2023</p>
-      <h3>Backend developer</h3>
-      <span class="co">Streams</span>
-      <p>Services for a geospatial product.</p>
-    </article>
-
-    <article class="panel pop" style="--r:1.2deg;--i:5">
-      <div class="sfx" aria-hidden="true" style="--s:5.4rem;--f:1.3rem;--c:var(--pink)"><span>ZAP!</span></div>
-      <p class="yr">2022–2023</p>
-      <h3>Backend developer</h3>
-      <span class="co">Swift Medispark</span>
-      <p>Backend work on a healthtech product.</p>
-    </article>
-
-    <article class="panel pop" style="--r:-1.2deg;--i:6">
-      <div class="sfx" aria-hidden="true" style="--s:6rem;--f:1.05rem;--c:var(--yellow)"><span style="color:var(--red)">KAPOW!</span></div>
-      <p class="yr">2019–2021</p>
-      <h3>Developer, then product lead</h3>
-      <span class="co">Cuesoft</span>
-      <p>Co-founded the company. Started Cueprise, an ERP product, and led a team of ten designers and developers from requirements to delivery.</p>
-    </article>
-  </div>
-</section>
-
-<section class="page" id="ventures">
-  <div class="wrap">
-    <div class="head" style="margin-bottom:2.8rem">
-      <p class="cap y pop" style="--r:-2deg">Meanwhile, after hours…</p>
-      <h2 class="pop" style="--i:1">Ventures</h2>
+  <section class="section wrap" id="ventures">
+    <div class="section-heading">
+      <p class="section-index">02 / Ventures</p>
+      <h2>Ventures</h2>
     </div>
-    <div class="grid two">
-      <article class="panel big-panel pop" style="--r:-1.2deg;--i:2">
-        <div class="sfx" aria-hidden="true" style="--s:7rem;--f:1.6rem;--c:var(--teal)"><span>ZAP!</span></div>
+    <div class="entries">
+      <article class="venture">
         <h3>Intellode</h3>
         <p>An LLM-powered data science consultancy for Nigerian businesses. Its product, Intellode AI, turns company data into answers teams can act on.</p>
       </article>
-      <article class="panel big-panel pop" style="--r:1.2deg;--i:3">
-        <div class="sfx" aria-hidden="true" style="--s:7rem;--f:1.5rem;--c:var(--yellow)"><span style="color:var(--red)">WHAM!</span></div>
+      <article class="venture">
         <h3>Brandhaven</h3>
         <p>A digital agency. I lead a team of designers and marketers who build brands and websites for clients.</p>
       </article>
     </div>
-  </div>
-</section>
+  </section>
 
-<section class="page" id="stack">
-  <div class="wrap">
-    <div class="head" style="margin-bottom:2.8rem">
-      <p class="cap y pop" style="--r:-2deg">Power-ups unlocked</p>
-      <h2 class="pop" style="--i:1">Stack and study</h2>
+  <section class="section wrap" aria-label="Technology and education">
+    <div class="section-heading">
+      <p class="section-index">03 / Background</p>
+      <h2>Technology &amp; education</h2>
     </div>
-    <div class="grid two">
-      <article class="panel big-panel pop" style="--r:-1deg;--i:2">
-        <h3>Tech stack</h3>
-        <ul class="tags">
-          <li>Java</li><li>Spring Boot</li><li>Node.js</li><li>NestJS</li><li>PHP and Laravel</li><li>Python</li><li>React</li>
-        </ul>
-      </article>
-      <article class="panel big-panel pop" style="--r:1deg;--i:3">
-        <h3>Education</h3>
-        <ul class="edu">
-          <li><b>MBA, 2026 to 2028</b>University of Law</li>
-          <li><b>MSc Data Science for Business, 2024</b>University of Stirling, Merit</li>
-          <li><b>BSc Medical Physiology</b>University of Ilorin</li>
-        </ul>
-      </article>
+    <div class="two-column">
+      <section class="subsection" aria-labelledby="technology-heading">
+        <h3 id="technology-heading">Technology</h3>
+        <dl>
+          <div class="skill-group">
+            <dt>Backend</dt>
+            <dd>Java, Spring Boot, Node.js, NestJS, PHP and Laravel</dd>
+          </div>
+          <div class="skill-group">
+            <dt>Frontend</dt>
+            <dd>React</dd>
+          </div>
+          <div class="skill-group">
+            <dt>Data and AI</dt>
+            <dd>Python, LLM products</dd>
+          </div>
+        </dl>
+      </section>
+      <section class="subsection" aria-labelledby="education-heading">
+        <h3 id="education-heading">Education</h3>
+        <div class="education-entry">
+          <h3>MBA, 2026 to 2028</h3>
+          <p>University of Law</p>
+        </div>
+        <div class="education-entry">
+          <h3>MSc Data Science for Business, 2024</h3>
+          <p>University of Stirling, Merit</p>
+        </div>
+        <div class="education-entry">
+          <h3>BSc Medical Physiology</h3>
+          <p>University of Ilorin</p>
+        </div>
+      </section>
     </div>
-  </div>
-</section>
+  </section>
 
-<section class="page end" id="contact">
-  <div class="sfx pop" style="--i:4" aria-hidden="true"><span>THE END?</span></div>
-  <div class="wrap">
-    <p class="cap y pop" style="--r:-2deg">To be continued…</p>
-    <h2 class="pop" style="--i:1">Have something to build? Send me a note.</h2>
-    <a class="mail pop" style="--r:-1deg;--i:2" href="mailto:segun9679@gmail.com">segun9679@gmail.com</a>
-    <div class="actions pop" style="--i:3">
-      <button class="btn" type="button" id="copy">Copy email</button>
-      <span class="status" id="status" role="status" aria-live="polite"></span>
+  <section class="section contact" id="contact">
+    <div class="wrap">
+      <p class="section-index">04 / Contact</p>
+      <h2>Have something interesting to build?</h2>
+      <a class="contact-email" href="mailto:segun9679@gmail.com">segun9679@gmail.com</a>
+      <div class="copy-row">
+        <button class="copy-button" type="button" id="copy">Copy email</button>
+        <span class="status" id="status" role="status" aria-live="polite"></span>
+      </div>
+      <div class="social-links" aria-label="Social links">
+        <a href="https://github.com/segunemmanuel" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/segun-adeyemi" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
     </div>
-    <p class="foot">© 2026 Emmanuel Adeyemi, Birmingham, UK</p>
-  </div>
-</section>
+  </section>
 </main>
 
+<footer class="footer">
+  <div class="wrap">© 2026 Emmanuel Adeyemi, Birmingham, UK</div>
+</footer>
+
 <script>
-(function () {
-  var phrases = ["ERP systems", "safety platforms", "geospatial tools", "LLM products"];
-  var el = document.getElementById("type");
-  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+var copyButton = document.getElementById("copy");
+var copyStatus = document.getElementById("status");
 
-  if (!reduce) {
-    var p = 0, i = 0, deleting = false;
-    el.textContent = "";
-    (function tick() {
-      var word = phrases[p], delay;
-      if (!deleting) {
-        i++; el.textContent = word.slice(0, i);
-        if (i === word.length) { deleting = true; delay = 1800; } else { delay = 70; }
-      } else {
-        i--; el.textContent = word.slice(0, i);
-        if (i === 0) { deleting = false; p = (p + 1) % phrases.length; delay = 350; } else { delay = 35; }
+copyButton.addEventListener("click", function () {
+  try {
+    navigator.clipboard.writeText("segun9679@gmail.com").then(
+      function () {
+        copyStatus.textContent = "Copied to clipboard.";
+        window.setTimeout(function () { copyStatus.textContent = ""; }, 2500);
+      },
+      function () {
+        copyStatus.textContent = "Copy failed. Select the address above instead.";
       }
-      setTimeout(tick, delay);
-    })();
+    );
+  } catch (error) {
+    copyStatus.textContent = "Copy failed. Select the address above instead.";
   }
-
-  // Page entry: the page crossing the middle of the screen is "current"
-  var pages = [].slice.call(document.querySelectorAll(".page"));
-  var dots = [].slice.call(document.querySelectorAll(".dots a"));
-  if ("IntersectionObserver" in window) {
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (e) {
-        e.target.classList.toggle("in", e.isIntersecting);
-        if (e.isIntersecting) {
-          dots.forEach(function (d) {
-            d.setAttribute("aria-current", d.getAttribute("href") === "#" + e.target.id ? "true" : "false");
-          });
-        }
-      });
-    }, { rootMargin: "-45% 0px -45% 0px", threshold: 0 });
-    pages.forEach(function (pg) { io.observe(pg); });
-  } else {
-    pages.forEach(function (pg) { pg.classList.add("in"); });
-  }
-
-  var btn = document.getElementById("copy");
-  var status = document.getElementById("status");
-  btn.addEventListener("click", function () {
-    var done = function (msg) {
-      status.textContent = msg;
-      setTimeout(function () { status.textContent = ""; }, 2500);
-    };
-    try {
-      navigator.clipboard.writeText("segun9679@gmail.com").then(
-        function () { done("Copied to clipboard."); },
-        function () { done("Copy failed. Select the address above instead."); }
-      );
-    } catch (e) {
-      done("Copy failed. Select the address above instead.");
-    }
-  });
-})();
+});
 </script>
 </body>
 </html>
